@@ -92,56 +92,96 @@ Sets a topic on the current channel.
 
 ***
 
-.setchanlname
-ADMINISTRATION
+### .setchanlname
 Changes the name of the current channel.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.schn NewName
-.edit
-ADMINISTRATION
+
+>REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE
+* .schn NewName
+
+***
+
+### .edit
 Edits bot's message, you have to specify message ID and new text. Supports embeds.
-REQUIRES
-MANAGEMESSAGES SERVER PERMISSION
-.edit 7479498384 Hi :^)
-.autoassignrole
-ADMINISTRATION
+
+>REQUIRES
+* MANAGEMESSAGES SERVER PERMISSION
+
+>USAGE
+* .edit 7479498384 Hi :^)
+
+***
+
+### .autoassignrole
 Automaticaly assigns a specified role to every user who joins the server. Provide no parameters to disable.
-REQUIRES
-MANAGEROLES SERVER PERMISSION
-.aar
-.aar RoleName
-.sqlselect
-ADMINISTRATION
+
+>REQUIRES
+* MANAGEROLES SERVER PERMISSION
+
+>USAGE
+* .aar
+* .aar RoleName
+
+***
+
+### .sqlselect
 Executes provided sql query and returns the results. Dangerous.
-REQUIRES
-BOT OWNER ONLY
-.sqlselect SELECT * FROM DiscordUser LIMIT 5
-.sqlexec
-ADMINISTRATION
+
+>REQUIRES
+* BOT OWNER/DEV ONLY
+
+>USAGE
+* .sqlselect SELECT * FROM DiscordUser LIMIT 5
+
+***
+
+### .sqlexec
 Executes provided sql command and returns the number of affected rows. Dangerous.
-REQUIRES
-BOT OWNER ONLY
-.sqlexec UPDATE DiscordUser SET CurrencyAmount=CurrencyAmount+1234
-.deletewaifus
-ADMINISTRATION
+
+>REQUIRES
+* BOT OWNER ONLY
+
+>USAGE 
+* .sqlexec UPDATE DiscordUser SET CurrencyAmount=CurrencyAmount+1234
+
+***
+### .deletewaifus
 Deletes everything from WaifuUpdates, WaifuItem and WaifuInfo tables.
-REQUIRES
-BOT OWNER ONLY
-.deletewaifus
-.deletewaifu
-ADMINISTRATION
+
+>REQUIRES
+* BOT OWNER ONLY
+
+>USAGE
+* .deletewaifus
+
+***
+
+### .deletewaifu
+
 Deletes everything from WaifuUpdates, WaifuItem and WaifuInfo tables for the specified user. Also makes specified user's waifus free.
-REQUIRES
-BOT OWNER ONLY
-.deletewaifus
-.deletecurrency
-ADMINISTRATION
+
+>REQUIRES
+* BOT OWNER ONLY
+
+>USAGE
+* .deletewaifus
+
+***
+
+### .deletecurrency
 Deletes everything from Currency and CurrencyTransactions.
-REQUIRES
-BOT OWNER ONLY
-.deletecurrency
-.deleteplaylists
+
+>REQUIRES
+* BOT OWNER ONLY
+
+>USAGE
+* .deletecurrency
+
+***
+
+### .deleteplaylists
 ADMINISTRATION
 Deletes everything from MusicPlaylists.
 REQUIRES
