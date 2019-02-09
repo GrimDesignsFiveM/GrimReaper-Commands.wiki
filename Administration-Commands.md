@@ -21,43 +21,77 @@ Deafens mentioned user or users.
 > USAGE
 * .deaf "@Someguy"
 * .deaf "@Someguy" "@Someguy"
-* .undeafen
-ADMINISTRATION
+
+***
+
+### .undeafen
 Undeafens mentioned user or users.
-REQUIRES
-DEAFENMEMBERS SERVER PERMISSION
-.undef "@Someguy"
-.undef "@Someguy" "@Someguy"
-.delvoichanl
-ADMINISTRATION
+
+>REQUIRES
+* DEAFENMEMBERS SERVER PERMISSION
+
+>USAGE
+
+* .undef "@Someguy"
+* .undef "@Someguy" "@Someguy"
+
+***
+
+### .delvoichanl
 Deletes a voice channel with a given name.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.dvch VoiceChannelName
-.creatvoichanl
-ADMINISTRATION
+
+> REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE
+* .dvch VoiceChannelName
+
+***
+
+### .creatvoichanl
 Creates a new voice channel with a given name.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.cvch VoiceChannelName
-.deltxtchanl
-ADMINISTRATION
+
+>REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE 
+* .cvch VoiceChannelName
+
+***
+
+### .deltxtchanl
 Deletes a text channel with a given name.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.dtch TextChannelName
-.creatxtchanl
-ADMINISTRATION
+
+>REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE
+* .dtch TextChannelName
+
+***
+
+### .creatxtchanl
 Creates a new text channel with a given name.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.ctch TextChannelName
-.settopic
-ADMINISTRATION
+
+>REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE
+* .ctch TextChannelName
+
+***
+
+### .settopic
 Sets a topic on the current channel.
-REQUIRES
-MANAGECHANNELS SERVER PERMISSION
-.st My new topic
+
+>REQUIRES
+* MANAGECHANNELS SERVER PERMISSION
+
+>USAGE
+* .st My new topic
+
+***
+
 .setchanlname
 ADMINISTRATION
 Changes the name of the current channel.
