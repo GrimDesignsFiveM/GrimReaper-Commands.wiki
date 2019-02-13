@@ -1251,7 +1251,7 @@ REQUIRES
 
 ***
 
-###.vcrolelist
+### .vcrolelist
 Shows a list of currently set voice channel roles.
 
 >USAGE
