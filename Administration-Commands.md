@@ -182,13 +182,17 @@ Deletes everything from Currency and CurrencyTransactions.
 ***
 
 ### .deleteplaylists
-ADMINISTRATION
 Deletes everything from MusicPlaylists.
-REQUIRES
-BOT OWNER ONLY
-.deleteplaylists
+
+>REQUIRES
+* BOT OWNER ONLY
+
+>USAGE
+* .deleteplaylists
+
+***
+
 .deleteexp
-ADMINISTRATION
 deleteexp
 REQUIRES
 BOT OWNER ONLY
