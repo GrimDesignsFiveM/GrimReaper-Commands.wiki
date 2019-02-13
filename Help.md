@@ -38,10 +38,10 @@ HELP
 Generates the commandlist.md file.
 
 >REQUIRES
-BOT OWNER ONLY
+* **BOT OWNER ONLY**
 
 >USAGE
-.hgit
+* .hgit
 
 ***
 
