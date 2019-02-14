@@ -420,19 +420,6 @@ Removes a playing string on a given number.
 
 ***
 
-### .prefix
-Sets this server's prefix for all bot commands. 
-Provide no parameters to see the current server prefix. 
-
->REQUIRES
-* ADMINISTRATOR SERVER PERMISSIONS
-
->USAGE
-* .prefix newprefix
-* .prefix
-
-***
-
 .defprefix
 Sets bot's default prefix for all bot commands. 
 Provide no parameters to see the current default prefix. 
