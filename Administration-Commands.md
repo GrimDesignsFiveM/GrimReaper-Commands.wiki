@@ -420,7 +420,7 @@ Removes a playing string on a given number.
 
 ***
 
-.defprefix
+### .defprefix
 Sets bot's default prefix for all bot commands. 
 Provide no parameters to see the current default prefix. 
 This will not change this server's current prefix.
