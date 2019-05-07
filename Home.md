@@ -1,7 +1,7 @@
-### **WELCOME TO THE GRIMBOT COMMANDS WIKI!**
+### **WELCOME TO THE GrimReaper Bot COMMANDS WIKI!**
 ***
 ### ABOUT
-* GrimBot is a custom discord bot scripted and created by GrimDesigns with the help of a few other devs and some old archived source code of some outdated (no longer supported) Bots. Completely Re-Worked & Re-Designed Code brings you this masterpiece you see before you. 
+* GrimReaper is a custom discord bot scripted and created by GrimDesigns with the help of a few other devs and some old archived source code of some outdated (no longer supported) Bots. Completely Re-Worked & Re-Designed Code brings you this masterpiece you see before you. 
 
 ***
 
